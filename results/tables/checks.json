@@ -1,0 +1,11 @@
+{
+  "settings": 36,
+  "runs": 1080,
+  "offered_records": 302550,
+  "distinct_workloads": 120,
+  "archived_raco_traces_matched": 270,
+  "archived_shortest_count_vectors_matched": 120,
+  "archived_pilot_matched": true,
+  "pending_at_end": 0,
+  "reputation_checks_skipped_at_simultaneous_decisions": 0
+}
